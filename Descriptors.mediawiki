@@ -1,0 +1,5 @@
+This text explains the main features of different descriptors available in DP.
+# hybrid
+# se_r
+# se_a
+# 3 body embedding
