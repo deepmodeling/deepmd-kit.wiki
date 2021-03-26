@@ -1,1 +1,0 @@
-## Model deviation with lammps
