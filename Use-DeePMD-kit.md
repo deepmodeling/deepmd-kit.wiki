@@ -204,6 +204,7 @@ $ dp freeze -o graph.pb
 ```
 in the folder where the model is trained. The output database is called `graph.pb`.
 
+## Compress a model
 
 ## Test a model
 
