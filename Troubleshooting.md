@@ -49,6 +49,8 @@ If this does not solve your problem, try to decompress the LAMMPS source tarball
 
 ## Management of DeepMD with conda
 
+## Hardware platforms
+
 [1]: http://www.global-sci.com/galley/CiCP-2017-0213.pdf
 [2]: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.143001
 [3]:https://arxiv.org/abs/1805.09003
