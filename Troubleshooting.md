@@ -47,6 +47,7 @@ and then install the new `USER-DEEPMD`.
 
 If this does not solve your problem, try to decompress the LAMMPS source tarball and install LAMMPS from scratch again, which typically should be very fast.
 
+## Management of DeepMD with conda
 
 [1]: http://www.global-sci.com/galley/CiCP-2017-0213.pdf
 [2]: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.143001
