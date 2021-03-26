@@ -1,2 +1,2 @@
-# Type embedding
-# Interpolation with tabulated pair potentials
+## Type embedding
+## Interpolation with tabulated pair potentials
